@@ -1,0 +1,6 @@
+{
+  "name": "Lantera Mekarsari",
+  "description": "Layanan Administrasi Terpadu Kelurahan Mekarsari dengan sinkronisasi database real-time, asisten live chat AI, dan notifikasi pembaruan status pengajuan surat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
